@@ -1,0 +1,53 @@
+[
+    {
+        "Tables_in_records_db": "cache"
+    },
+    {
+        "Tables_in_records_db": "cache_locks"
+    },
+    {
+        "Tables_in_records_db": "failed_jobs"
+    },
+    {
+        "Tables_in_records_db": "job_batches"
+    },
+    {
+        "Tables_in_records_db": "jobs"
+    },
+    {
+        "Tables_in_records_db": "migrations"
+    },
+    {
+        "Tables_in_records_db": "password_reset_tokens"
+    },
+    {
+        "Tables_in_records_db": "personal_access_tokens"
+    },
+    {
+        "Tables_in_records_db": "ph_brgy"
+    },
+    {
+        "Tables_in_records_db": "ph_citymun"
+    },
+    {
+        "Tables_in_records_db": "ph_postalcode"
+    },
+    {
+        "Tables_in_records_db": "ph_province"
+    },
+    {
+        "Tables_in_records_db": "ph_region"
+    },
+    {
+        "Tables_in_records_db": "sessions"
+    },
+    {
+        "Tables_in_records_db": "t_customer"
+    },
+    {
+        "Tables_in_records_db": "t_customers"
+    },
+    {
+        "Tables_in_records_db": "users"
+    }
+]

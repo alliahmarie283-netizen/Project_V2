@@ -1,0 +1,18 @@
+{
+    "citymunCols": [
+        "id",
+        "psgcCode",
+        "citymunDesc",
+        "regDesc",
+        "provCode",
+        "citymunCode"
+    ],
+    "brgyCols": [
+        "id",
+        "brgyCode",
+        "brgyDesc",
+        "regCode",
+        "provCode",
+        "citymunCode"
+    ]
+}
